@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://klardev.de/sitemap-index.xml
